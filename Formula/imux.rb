@@ -1,19 +1,19 @@
 class Imux < Formula
   desc "Terminal multiplexer with images in the scrollback"
   homepage "https://imux.cc"
-  version "0.3.0"
+  version "0.3.1"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-aarch64-apple-darwin.tar.gz"
       mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-aarch64-apple-darwin.tar.gz"
-      sha256 "80a96d68fe453cd0b92ee4082b7bf028e582c1ae39d29040fe5511c35454ea14"
+      sha256 "b889feb52420589d29e0fda07f8975e71633cea639ac1310522504cdad828ad6"
     end
     on_intel do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-x86_64-apple-darwin.tar.gz"
       mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-x86_64-apple-darwin.tar.gz"
-      sha256 "501fb21dd949d848705791e939a3675f4301b8558b32ff201836dfc1e02a6188"
+      sha256 "418f588af1006889f40f20cdcc0444450cf14136d81cf74980a37ef6cf847769"
     end
   end
 
@@ -21,12 +21,12 @@ class Imux < Formula
     on_arm do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-aarch64-unknown-linux-gnu.tar.gz"
       mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9374c21bbe187db762ff9e77068cba5ec42692392e61549e667bd1505731dcc3"
+      sha256 "bfb6df9b30fb270c7a275f172082a026a626562f1b53c0e5b621b2972b1070f8"
     end
     on_intel do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-x86_64-unknown-linux-gnu.tar.gz"
       mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f2dd8368badff199b1addc09cdbfe86f2b75be0829b869750cd8216942159dfb"
+      sha256 "dc7e0806d033abbc77853e20d951e945f1db5cd70bf6431656fb555308cf123d"
     end
   end
 
