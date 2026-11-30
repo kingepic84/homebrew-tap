@@ -7,10 +7,12 @@ class Imux < Formula
   on_macos do
     on_arm do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-aarch64-apple-darwin.tar.gz"
+      mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-aarch64-apple-darwin.tar.gz"
       sha256 "80a96d68fe453cd0b92ee4082b7bf028e582c1ae39d29040fe5511c35454ea14"
     end
     on_intel do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-x86_64-apple-darwin.tar.gz"
+      mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-x86_64-apple-darwin.tar.gz"
       sha256 "501fb21dd949d848705791e939a3675f4301b8558b32ff201836dfc1e02a6188"
     end
   end
@@ -18,10 +20,12 @@ class Imux < Formula
   on_linux do
     on_arm do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-aarch64-unknown-linux-gnu.tar.gz"
+      mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-aarch64-unknown-linux-gnu.tar.gz"
       sha256 "9374c21bbe187db762ff9e77068cba5ec42692392e61549e667bd1505731dcc3"
     end
     on_intel do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-x86_64-unknown-linux-gnu.tar.gz"
+      mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-x86_64-unknown-linux-gnu.tar.gz"
       sha256 "f2dd8368badff199b1addc09cdbfe86f2b75be0829b869750cd8216942159dfb"
     end
   end
