@@ -1,19 +1,19 @@
 class Imux < Formula
   desc "Terminal multiplexer with images in the scrollback"
   homepage "https://imux.cc"
-  version "0.7.0"
+  version "0.8.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-aarch64-apple-darwin.tar.gz"
       mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-aarch64-apple-darwin.tar.gz"
-      sha256 "a1b75913f129866beeab64ddd6a325ccc8e09c07f998116d0f14831004a8e586"
+      sha256 "992747dfdc3b88b273c2529b5002ec41390b9ac94c2c7437919aaccac2b10d52"
     end
     on_intel do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-x86_64-apple-darwin.tar.gz"
       mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-x86_64-apple-darwin.tar.gz"
-      sha256 "c790d12dc4364673f03e205f742208ede5d31c439ee50db841ed897b8befb213"
+      sha256 "a728b0974134cf809a6609d6052576ad6fa49d3bb7e5dc1272b9dacc98b32ac1"
     end
   end
 
@@ -21,12 +21,12 @@ class Imux < Formula
     on_arm do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-aarch64-unknown-linux-gnu.tar.gz"
       mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e503d90c36e0df686708d905ba05817beab09802217bd0ef555aa8c5607101b9"
+      sha256 "62b85aba1a4182c49c09093ff5e446e0da0aefd5b52e86c9c9538b23c083da30"
     end
     on_intel do
       url "https://git.kingepic84.page/kingepic84/imux/releases/download/v#{version}/imux-x86_64-unknown-linux-gnu.tar.gz"
       mirror "https://github.com/kingepic84/imux/releases/download/v#{version}/imux-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bf1c6ee67511ae542a3470782b8061565d508efa3f61c8ef0adb7c6c5b60f3e5"
+      sha256 "6a96beb80564adb756bd42d940e7d833fcd08691edd439c041de530f0381be8f"
     end
   end
 
@@ -38,8 +38,11 @@ class Imux < Formula
 
   def caveats
     <<~EOS
-      Run this once to install the agent skill and to set up your shell:
-        imux setup
+      The first time you run imux after installing or upgrading, it runs "imux setup" itself (the
+      agent skill, the Claude Code plugin, and a line in your shell startup file; IMUX_NO_SETUP=1
+      stops that) and restarts a server in which only shells and idle agents are running.
+      To switch a running server to the new version now:
+        imux restart-server   (or imux kill-server, which ends the sessions)
     EOS
   end
 
