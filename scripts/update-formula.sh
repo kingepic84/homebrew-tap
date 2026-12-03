@@ -83,8 +83,11 @@ class Imux < Formula
 
   def caveats
     <<~EOS
-      Run this once to install the agent skill and to set up your shell:
-        imux setup
+      The first time you run imux after installing or upgrading, it runs "imux setup" itself (the
+      agent skill, the Claude Code plugin, and a line in your shell startup file; IMUX_NO_SETUP=1
+      stops that) and restarts a server in which only shells and idle agents are running.
+      To switch a running server to the new version now:
+        imux restart-server   (or imux kill-server, which ends the sessions)
     EOS
   end
 
